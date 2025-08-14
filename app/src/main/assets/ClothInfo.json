@@ -1,0 +1,394 @@
+[
+    {
+      "productId": 1,
+      "name": "sweater",
+      "price": 3000,
+      "clothUrl": "https://res.cloudinary.com/donjocd88/image/upload/v1737368436/sweater_z8fo5l.jpg",
+      "description": "Eiusmod esse fugiat nulla mollit minim. Irure dolore dolor ipsum elit ullamco deserunt culpa reprehenderit elit irure laborum amet dolore sit. Ea dolore anim ipsum amet proident incididunt do qui culpa. Ullamco ut voluptate ut nostrud non aliquip voluptate tempor elit amet sit dolore do. Commodo aute ullamco voluptate dolor culpa ut labore laborum.",
+      "Rating": 5
+    },
+    {
+      "productId": 2,
+      "name": "coat",
+      "price": 6000,
+      "clothUrl": "https://res.cloudinary.com/donjocd88/image/upload/v1737368439/coat_vimdr1.jpg",
+      "description": "Consectetur tempor consectetur veniam cillum nulla sunt ipsum incididunt laboris labore esse. Qui nulla consequat aliquip dolore consectetur culpa dolore minim ea eu quis quis. Pariatur amet ut ex deserunt officia esse nisi labore aliquip dolore sunt esse.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 3,
+      "name": "gloves",
+      "price": 1500,
+      "clothUrl": "https://res.cloudinary.com/donjocd88/image/upload/v1737368436/gloves_qqzibv.jpg",
+      "description": "Excepteur elit non aute do culpa cupidatat. Voluptate ad laboris fugiat est magna ullamco velit cillum fugiat quis elit sint. Excepteur qui cupidatat mollit proident ipsum nisi Lorem sit sunt magna labore id commodo minim. Nulla duis officia esse labore officia ipsum sint anim et eu non ea. Proident culpa ullamco minim fugiat nisi sunt nulla eu non pariatur labore commodo amet. Labore est cupidatat ullamco nisi quis duis.",
+      "Rating": 3
+    },
+    {
+      "productId": 4,
+      "name": "hoodie",
+      "price": 3500,
+      "clothUrl": "https://res.cloudinary.com/donjocd88/image/upload/v1737368436/hoodie_e8rwg4.jpg",
+      "description": "Lorem dolore id dolore aliqua anim proident dolor eu aute est. Lorem sint voluptate voluptate mollit laboris do dolor incididunt nostrud culpa nulla dolore. Incididunt nisi est esse eu aliqua amet cupidatat occaecat mollit et minim occaecat.",
+      "Rating": 2.5
+    },
+    {
+      "productId": 5,
+      "name": "jacket",
+      "price": 4500,
+      "clothUrl": "https://res.cloudinary.com/donjocd88/image/upload/v1737368435/jacket_gl0rx6.jpg",
+      "description": "Dolor ipsum incididunt velit mollit duis dolore cillum. Velit aliqua tempor in aute anim. Quis deserunt consectetur labore incididunt. Commodo incididunt sit qui non. Adipisicing eiusmod commodo ut nostrud Lorem nulla. Cupidatat et nisi exercitation cillum amet fugiat. Aliquip proident tempor adipisicing dolore consectetur pariatur non cupidatat enim in aliqua ut fugiat qui.",
+      "Rating": 5
+    },
+    {
+      "productId": 6,
+      "name": "shirt",
+      "price": 1000,
+      "clothUrl": "https://res.cloudinary.com/donjocd88/image/upload/v1737368436/shirt_jfgqml.jpg",
+      "description": "Laborum mollit adipisicing sunt consectetur voluptate. Id qui ea irure nostrud magna aliqua consequat amet adipisicing anim officia eu aliqua ea. Lorem in aliquip commodo excepteur nulla magna eu ea Lorem minim veniam laborum adipisicing. Quis incididunt ipsum excepteur incididunt quis laboris qui exercitation anim. Dolore sunt culpa adipisicing id adipisicing eiusmod adipisicing fugiat magna aliquip eu amet. Lorem aute labore commodo do consectetur incididunt sint Lorem quis nostrud do aliqua nisi Lorem.",
+      "Rating": 4
+    },
+    {
+      "productId": 7,
+      "name": "socks",
+      "price": 300,
+      "clothUrl": "https://res.cloudinary.com/donjocd88/image/upload/v1737368432/socks_bste05.jpg",
+      "description": "Ullamco do veniam do adipisicing nulla ad. Dolor amet cupidatat excepteur consequat in fugiat. Duis sint dolore nulla Lorem voluptate laboris id cupidatat proident magna id consequat. Est irure cupidatat ipsum velit aliqua laboris est do magna sunt et velit et.",
+      "Rating": 4
+    },
+    {
+      "productId": 8,
+      "name": "t-shirt",
+      "price": 350,
+      "clothUrl": "https://res.cloudinary.com/donjocd88/image/upload/v1737368434/t-shirt_foh76j.jpg",
+      "description": "Proident consectetur enim adipisicing dolore anim nostrud irure laboris officia voluptate ex et. Pariatur dolor deserunt adipisicing duis id. Eiusmod reprehenderit commodo reprehenderit in laboris voluptate do exercitation. Est ad est velit sint. Non occaecat cupidatat aute fugiat reprehenderit laboris consectetur officia pariatur est culpa. Cupidatat cillum dolore amet irure cillum esse reprehenderit eiusmod amet quis in incididunt. Non laborum ut deserunt laborum dolore incididunt enim pariatur.",
+      "Rating": 3.5
+    },
+    {
+      "productId": 9,
+      "name": "winter jacket",
+      "price": 9000,
+      "clothUrl": "https://res.cloudinary.com/donjocd88/image/upload/v1737368432/winterJacket_fqs6j7.jpg",
+      "description": "Labore Lorem sunt consequat ad non irure culpa tempor labore enim duis pariatur veniam ipsum. Excepteur magna elit occaecat dolor cupidatat laborum culpa occaecat sunt ut proident dolor commodo. Irure voluptate exercitation ex tempor deserunt excepteur dolor id sint. Ex nostrud minim aliqua ad aliquip esse id enim proident.",
+      "Rating": 5
+    },
+    {
+      "productId": 10,
+      "name": "blazer",
+      "price": 5500,
+      "clothUrl": "https://res.cloudinary.com/donjocd88/image/upload/v1737368434/blazer_v1uxwa.jpg",
+      "description": "Incididunt esse qui Lorem eiusmod occaecat reprehenderit mollit veniam excepteur cupidatat cillum aute enim. Labore fugiat cillum ipsum sint. Consectetur ex laborum magna duis tempor ut voluptate sunt consequat sit adipisicing culpa. Ad ea duis eiusmod officia do consequat incididunt. Do dolore reprehenderit commodo duis anim.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 11,
+      "name": "scarf",
+      "price": 800,
+      "clothUrl": "scarf_image_1",
+      "description": "A warm and cozy scarf to keep you comfortable during chilly weather.",
+      "Rating": 4
+    },
+    {
+      "productId": 12,
+      "name": "boots",
+      "price": 5000,
+      "clothUrl": "boots_image_2",
+      "description": "Durable and stylish boots designed for cold weather protection.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 13,
+      "name": "sweatpants",
+      "price": 2000,
+      "clothUrl": "sweatpants_image_3",
+      "description": "Comfortable sweatpants perfect for lounging or working out.",
+      "Rating": 3
+    },
+    {
+      "productId": 14,
+      "name": "raincoat",
+      "price": 2500,
+      "clothUrl": "raincoat_image_4",
+      "description": "Waterproof raincoat to keep you dry during wet weather.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 15,
+      "name": "cargo pants",
+      "price": 2200,
+      "clothUrl": "cargo_pants_image_5",
+      "description": "Stylish cargo pants with multiple pockets for added functionality.",
+      "Rating": 4
+    },
+    {
+      "productId": 16,
+      "name": "sweater vest",
+      "price": 1800,
+      "clothUrl": "sweater_vest_image_6",
+      "description": "A versatile sweater vest for layering during cooler seasons.",
+      "Rating": 3.5
+    },
+    {
+      "productId": 17,
+      "name": "rain boots",
+      "price": 3500,
+      "clothUrl": "rain_boots_image_7",
+      "description": "Keep your feet dry with stylish and durable rain boots.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 18,
+      "name": "cardigan",
+      "price": 1500,
+      "clothUrl": "cardigan_image_8",
+      "description": "Cozy cardigan perfect for layering over any outfit.",
+      "Rating": 3.5
+    },
+    {
+      "productId": 19,
+      "name": "winter hat",
+      "price": 600,
+      "clothUrl": "winter_hat_image_9",
+      "description": "Warm winter hat to keep your head toasty in cold weather.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 20,
+      "name": "puffer jacket",
+      "price": 8000,
+      "clothUrl": "puffer_jacket_image_10",
+      "description": "A thick, insulated jacket that provides extra warmth during winter.",
+      "Rating": 5
+    },
+    {
+      "productId": 21,
+      "name": "denim jacket",
+      "price": 3500,
+      "clothUrl": "denim_jacket_image_11",
+      "description": "Classic denim jacket with a modern fit and style.",
+      "Rating": 4
+    },
+    {
+      "productId": 22,
+      "name": "peacoat",
+      "price": 7000,
+      "clothUrl": "peacoat_image_12",
+      "description": "A stylish peacoat that adds elegance to your winter wardrobe.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 23,
+      "name": "thermal shirt",
+      "price": 1300,
+      "clothUrl": "thermal_shirt_image_13",
+      "description": "Thermal shirt designed for warmth and comfort during cold months.",
+      "Rating": 4
+    },
+    {
+      "productId": 24,
+      "name": "leggings",
+      "price": 1000,
+      "clothUrl": "leggings_image_14",
+      "description": "Soft, stretchy leggings for ultimate comfort.",
+      "Rating": 3.5
+    },
+    {
+      "productId": 25,
+      "name": "blouse",
+      "price": 2500,
+      "clothUrl": "blouse_image_15",
+      "description": "Elegant blouse perfect for both work and casual outings.",
+      "Rating": 4
+    },
+    {
+      "productId": 26,
+      "name": "sneakers",
+      "price": 4000,
+      "clothUrl": "sneakers_image_16",
+      "description": "Casual sneakers perfect for everyday wear.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 27,
+      "name": "track pants",
+      "price": 1800,
+      "clothUrl": "track_pants_image_17",
+      "description": "Comfortable track pants for sports and casual wear.",
+      "Rating": 4
+    },
+    {
+      "productId": 28,
+      "name": "polo shirt",
+      "price": 1200,
+      "clothUrl": "polo_shirt_image_18",
+      "description": "A classic polo shirt with a comfortable fit and soft fabric.",
+      "Rating": 3.5
+    },
+    {
+      "productId": 29,
+      "name": "wool socks",
+      "price": 700,
+      "clothUrl": "wool_socks_image_19",
+      "description": "Warm wool socks perfect for winter days.",
+      "Rating": 4
+    },
+    {
+      "productId": 30,
+      "name": "blazer dress",
+      "price": 4500,
+      "clothUrl": "blazer_dress_image_20",
+      "description": "Elegant blazer dress that can be dressed up for any occasion.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 31,
+      "name": "flannel shirt",
+      "price": 1700,
+      "clothUrl": "flannel_shirt_image_21",
+      "description": "Soft and comfortable flannel shirt for casual wear.",
+      "Rating": 4
+    },
+    {
+      "productId": 32,
+      "name": "sweater dress",
+      "price": 3000,
+      "clothUrl": "sweater_dress_image_22",
+      "description": "Cozy sweater dress perfect for chilly days.",
+      "Rating": 3.5
+    },
+    {
+      "productId": 33,
+      "name": "knee-high boots",
+      "price": 5500,
+      "clothUrl": "knee_high_boots_image_23",
+      "description": "Fashionable knee-high boots to pair with any outfit.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 34,
+      "name": "chinos",
+      "price": 2200,
+      "clothUrl": "chinos_image_24",
+      "description": "Classic chinos that provide comfort and style.",
+      "Rating": 4
+    },
+    {
+      "productId": 35,
+      "name": "windbreaker",
+      "price": 2500,
+      "clothUrl": "windbreaker_image_25",
+      "description": "Lightweight windbreaker jacket for a casual yet functional look.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 36,
+      "name": "leather jacket",
+      "price": 9000,
+      "clothUrl": "leather_jacket_image_26",
+      "description": "A timeless leather jacket that adds a touch of edge to any look.",
+      "Rating": 5
+    },
+    {
+      "productId": 37,
+      "name": "wool sweater",
+      "price": 4500,
+      "clothUrl": "wool_sweater_image_27",
+      "description": "Warm wool sweater designed for the coldest days of the year.",
+      "Rating": 4
+    },
+    {
+      "productId": 38,
+      "name": "bermuda shorts",
+      "price": 1500,
+      "clothUrl": "bermuda_shorts_image_28",
+      "description": "Stylish and comfortable bermuda shorts perfect for summer.",
+      "Rating": 3.5
+    },
+    {
+      "productId": 39,
+      "name": "peacoat dress",
+      "price": 6000,
+      "clothUrl": "peacoat_dress_image_29",
+      "description": "Chic peacoat dress for a sophisticated and stylish look.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 40,
+      "name": "dress shoes",
+      "price": 3500,
+      "clothUrl": "dress_shoes_image_30",
+      "description": "Elegant dress shoes perfect for formal occasions.",
+      "Rating": 4
+    },
+    {
+      "productId": 41,
+      "name": "sports jacket",
+      "price": 4000,
+      "clothUrl": "sports_jacket_image_31",
+      "description": "Lightweight jacket perfect for outdoor sports and activities.",
+      "Rating": 4
+    },
+    {
+      "productId": 42,
+      "name": "satin blouse",
+      "price": 2500,
+      "clothUrl": "satin_blouse_image_32",
+      "description": "Luxurious satin blouse ideal for evening wear or parties.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 43,
+      "name": "bomber jacket",
+      "price": 5000,
+      "clothUrl": "bomber_jacket_image_33",
+      "description": "Trendy bomber jacket to add a cool edge to your style.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 44,
+      "name": "high-top sneakers",
+      "price": 4200,
+      "clothUrl": "high_top_sneakers_image_34",
+      "description": "Fashion-forward high-top sneakers for casual wear.",
+      "Rating": 4
+    },
+    {
+      "productId": 45,
+      "name": "floral dress",
+      "price": 3500,
+      "clothUrl": "floral_dress_image_35",
+      "description": "Pretty floral dress perfect for spring and summer.",
+      "Rating": 4.5
+    },
+    {
+      "productId": 46,
+      "name": "sweatshirt",
+      "price": 2200,
+      "clothUrl": "sweatshirt_image_36",
+      "description": "Comfortable sweatshirt ideal for casual outings.",
+      "Rating": 4
+    },
+    {
+      "productId": 47,
+      "name": "cargo shorts",
+      "price": 1800,
+      "clothUrl": "cargo_shorts_image_37",
+      "description": "Functional cargo shorts with plenty of pockets.",
+      "Rating": 3.5
+    },
+    {
+      "productId": 48,
+      "name": "slim-fit jeans",
+      "price": 3000,
+      "clothUrl": "slim_fit_jeans_image_38",
+      "description": "Slim-fit jeans designed to give you a sharp, modern look.",
+      "Rating": 4
+    },
+    {
+      "productId": 49,
+      "name": "pajama set",
+      "price": 1800,
+      "clothUrl": "pajama_set_image_39",
+      "description": "Comfortable pajama set for a relaxing night in.",
+      "Rating": 3.5
+    }
+  ]

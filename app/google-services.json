@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "157202018525",
+    "firebase_url": "https://shoppingapp-1093a-default-rtdb.firebaseio.com",
+    "project_id": "shoppingapp-1093a",
+    "storage_bucket": "shoppingapp-1093a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:157202018525:android:7867e6edee254481636b34",
+        "android_client_info": {
+          "package_name": "com.example.myspecial.quoteapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "157202018525-udjbiks62k3g37b2sd3t80fj60828o4n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.myspecial.quoteapplication",
+            "certificate_hash": "68751e35723df5ef62ad4809dcaa2e27866769b5"
+          }
+        },
+        {
+          "client_id": "157202018525-hh80klq1nhd5m37do3uf1s78mjpvadtd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQGuxa1Cx08J2sHe6btNv2bZ6HodrzHiw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "157202018525-3eqscsbprofr3kdqroldagmn1ck3qd2j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
